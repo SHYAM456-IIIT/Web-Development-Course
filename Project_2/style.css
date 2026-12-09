@@ -1,0 +1,43 @@
+body {
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+} 
+.card {
+    background-color: #fff;
+    border-radius: 30px;
+    width: 375px;
+    height: 500px;
+    box-shadow: 0 5px 10px;
+}
+.profile {
+    display: flex;
+    justify-content: center; 
+    background-color: blue;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+    height: 5cm;
+}
+.profile-img {
+    background-color: #4070f4;
+    width: 207px;
+    height: 207px;
+    border-radius: 50%;
+    margin-top: 30px;
+    padding: 4px;
+}
+.src {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    position: relative;
+    top: 0px;
+    object-fit: cover;
+    background-color: white;
+    padding: 3px; 
+}
+.text-data {
+    text-align: center;
+    margin: 60px;
+}
